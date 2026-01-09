@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-python-multipart
-validators
-requests
-PyPDF2
-Pillow
-imagehash
-ExifRead
